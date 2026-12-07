@@ -3,7 +3,7 @@
   window.__cqbHistoryChartsV075Loaded = true;
 
   const FIREBASE_VERSION = "12.16.0";
-  const DASHBOARD_LIMITS = { 4: 11.5, 5: 16.5, 6: 15 };
+  const DASHBOARD_LIMITS = { 4: 11.5, 5: 16.5, 6: 14.5 };
   let entries = [];
   let unsubscribeEntries = null;
   let versionObserver = null;

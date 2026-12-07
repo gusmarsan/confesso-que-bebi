@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "confesso-que-bebi-pwa-";
-const CACHE_NAME = `${CACHE_PREFIX}v0.7.7-fast5`;
+const CACHE_NAME = `${CACHE_PREFIX}v0.7.7-fast6`;
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -7,9 +7,9 @@ const APP_SHELL = [
   "./reset.html",
   "./install.html",
   "./manifest.webmanifest",
-  "./app-enhancements.js?v=0.7.7-fast5",
+  "./app-enhancements.js?v=0.7.7-fast6",
   "./app-dashboard-v06.js?v=0.7.7",
-  "./history-charts-v075.js?v=0.7.7-fast5",
+  "./history-charts-v075.js?v=0.7.7-fast6",
   "./backup-xlsx-v076.js?v=0.7.7",
   "./icon-192.png",
   "./icon-512.png"
