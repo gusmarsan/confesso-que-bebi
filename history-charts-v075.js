@@ -3,7 +3,7 @@
   window.__cqbHistoryChartsV075Loaded = true;
 
   const FIREBASE_VERSION = "12.16.0";
-  const DASHBOARD_LIMITS = { 4: 12, 5: 17, 6: 15 };
+  const DASHBOARD_LIMITS = { 4: 11.5, 5: 17, 6: 15 };
   let entries = [];
   let unsubscribeEntries = null;
   let versionObserver = null;
@@ -109,7 +109,7 @@
         limitLabel.className = "day-limit";
         card.appendChild(limitLabel);
       }
-      const expectedLabel = `de ${limit} doses`;
+      const expectedLabel = `de ${formatNumber(limit)} doses`;
       if (limitLabel.textContent !== expectedLabel) limitLabel.textContent = expectedLabel;
 
       let overLabel = card.querySelector(".day-over");

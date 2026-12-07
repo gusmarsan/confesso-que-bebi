@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#ff5f7a">
   <title>Instalar · Confesso que bebi</title>
-  <link rel="manifest" href="/confesso-que-bebi/manifest.webmanifest">
-  <link rel="icon" type="image/png" sizes="192x192" href="/confesso-que-bebi/icon-192.png">
-  <link rel="apple-touch-icon" href="/confesso-que-bebi/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
   <style>
     *{box-sizing:border-box}
     body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#fffaf5;color:#2d2540;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
@@ -26,13 +26,13 @@
 </head>
 <body>
   <main>
-    <img src="/confesso-que-bebi/icon-512.png" alt="Ícone do Confesso que bebi">
+    <img src="./icon-512.png" alt="Ícone do Confesso que bebi">
     <h1>Confesso que bebi</h1>
     <p>Esta página só libera a instalação quando o Chrome reconhecer o Confesso que bebi como aplicativo. Ela não cria atalhos.</p>
 
-    <a id="openChrome" class="chrome" href="intent://gusmarsan.github.io/confesso-que-bebi/install.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fgusmarsan.github.io%2Fconfesso-que-bebi%2Finstall.html;end">Abrir no Chrome</a>
+    <a id="openChrome" class="chrome" href="./install.html">Abrir no Chrome</a>
     <button id="installButton" type="button" hidden>Instalar como app</button>
-    <a href="/confesso-que-bebi/acesso.html">Abrir o app</a>
+    <a href="./acesso.html">Abrir o app</a>
 
     <div id="status" class="status"><strong>Verificando instalação…</strong><br>O botão “Instalar como app” aparecerá somente quando o Android liberar a instalação real.</div>
   </main>
@@ -41,6 +41,7 @@
     let deferredPrompt = null;
     const installButton = document.getElementById("installButton");
     const openChrome = document.getElementById("openChrome");
+    openChrome.href = `intent://${location.host}${location.pathname}#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(location.href)};end`;
     const status = document.getElementById("status");
     const standalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
     const ua = navigator.userAgent || "";
@@ -60,7 +61,7 @@
         return;
       }
       try {
-        await navigator.serviceWorker.register("/confesso-que-bebi/sw.js?rev=0.7.7-fast2", {scope:"/confesso-que-bebi/",updateViaCache:"none"});
+        await navigator.serviceWorker.register("./sw.js?rev=0.7.7-fast3", {scope:"./",updateViaCache:"none"});
         await navigator.serviceWorker.ready;
         if (!navigator.serviceWorker.controller && !sessionStorage.getItem("confesso-pwa-reloaded")) {
           sessionStorage.setItem("confesso-pwa-reloaded", "1");

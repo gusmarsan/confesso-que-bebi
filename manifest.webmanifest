@@ -3,8 +3,8 @@
   "name": "Confesso que bebi",
   "short_name": "Confesso",
   "description": "Registro pessoal de consumo de bebidas com sincronização entre aparelhos",
-  "start_url": "/confesso-que-bebi/acesso.html",
-  "scope": "/confesso-que-bebi/",
+  "start_url": "./acesso.html",
+  "scope": "./",
   "display": "standalone",
   "display_override": ["standalone"],
   "orientation": "portrait-primary",
@@ -13,25 +13,25 @@
   "prefer_related_applications": false,
   "icons": [
     {
-      "src": "/confesso-que-bebi/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/confesso-que-bebi/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/confesso-que-bebi/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/confesso-que-bebi/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
