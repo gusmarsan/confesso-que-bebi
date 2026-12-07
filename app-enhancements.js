@@ -7,7 +7,7 @@
   const DAY_PREFIX = "day-";
   const EXPECTED_DAY_DOSES = {
     0: 15,
-    5: 12,
+    5: 11.5,
     6: 17
   };
 

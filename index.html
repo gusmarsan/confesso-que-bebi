@@ -460,7 +460,7 @@
     if (!("serviceWorker" in navigator)) return;
 
     const register = () => {
-      navigator.serviceWorker.register("./sw.js?rev=0.7.7-fast1", {scope:"./", updateViaCache:"none"})
+      navigator.serviceWorker.register("./sw.js?rev=0.7.7-fast2", {scope:"./", updateViaCache:"none"})
         .then(registration => {
           const update = () => registration.update().catch(() => undefined);
           if ("requestIdleCallback" in window) requestIdleCallback(update, {timeout:2000});
@@ -717,7 +717,7 @@
     ];
 
     const DAY_LIMITS={
-      4:12,
+      4:11.5,
       5:17,
       6:15
     };
@@ -1425,7 +1425,7 @@
           <span class="day-name">${name}</span>
           <span class="day-number">${pad(date.getDate())}</span>
           <span class="day-dose">${formatNumber(doses,1)}</span>
-          ${limit?`<span class="day-limit">de ${limit} doses</span>`:""}
+          ${limit?`<span class="day-limit">de ${formatNumber(limit)} doses</span>`:""}
           ${overLimit?'<span class="day-over">limite ultrapassado</span>':""}`;
         el.dayGrid.appendChild(card);
       });
@@ -1855,7 +1855,7 @@
     resetEntryForm();
     renderAll();
   </script>
-  <script type="module" src="./app-enhancements.js?v=0.7.7"></script>
+  <script type="module" src="./app-enhancements.js?v=0.7.7-fast2"></script>
   <script type="module" src="./app-dashboard-v06.js?v=0.7.7"></script>
   <script type="module" src="./history-charts-v075.js?v=0.7.7"></script>
   <script type="module" src="./backup-xlsx-v076.js?v=0.7.7"></script>
